@@ -1,3 +1,4 @@
+
 fun main() {
     //Casting
     //Casting é utilizado para converter um tipo de dado para outro, podendo ser automático ou manual
@@ -28,6 +29,7 @@ fun main() {
     //neste caso no Kotlin ele aponta um erro dizendo que é necessário inserir o ponto e números decimais
 
 //    println("Valor de X: $a")
+
 
 
 }
